@@ -8,6 +8,13 @@ import json
 import os
 import re
 from datetime import datetime, timezone
+from urllib.parse import quote
+
+
+def quote_url(text):
+    """Shields.io badge text: '-' must be '--', '_' must be '__', spaces become '_'."""
+    text = text.replace("-", "--").replace("_", "__").replace(" ", "_")
+    return quote(text, safe="_")
 
 STATE_FILE = ".github/commit_state.json"
 README = "README.md"
@@ -45,7 +52,7 @@ def main():
     state = load_state()
     state[action] = state.get(action, 0) + 1
     emoji = {"feed": "🐟", "pet": "🤚", "bug": "🐞"}[action]
-    state["visitors"] = ([f"[@{user}](https://github.com/{user}) {emoji}"]
+    state["visitors"] = ([f'<a href="https://github.com/{user}">@{user}</a> {emoji}']
                          + state.get("visitors", []))[:5]
 
     total = state["feed"] + state["pet"] + state["bug"]
@@ -53,20 +60,28 @@ def main():
     face, quote = FACES[action]
     when = datetime.now(timezone.utc).strftime("%b %d, %H:%M UTC")
 
+    def badge(label, value, color):
+        value = quote_url(value)
+        return (f'<img src="https://img.shields.io/badge/{label}-{value}-{color}'
+                f'?style=flat-square&labelColor=1A1B27" />')
+
     block = f"""<!-- COMMIT:START -->
 <div align="center">
 
 ```
-   /\\_/\\
-  {face}   "{quote}"
-   > ^ <
+      /\\_/\\
+     {face}  ✿   "{quote}"
+     /> ♡ <\\
 ```
 
-**mood:** {mood} &nbsp;·&nbsp; **fed:** {state['feed']} 🐟 &nbsp;·&nbsp; **pets:** {state['pet']} 🤚 &nbsp;·&nbsp; **bugs found:** {state['bug']} 🐞
+{badge('mood', mood, 'C3A6FF')}
+{badge('fed', f"{state['feed']} 🐟", 'FFE5A5')}
+{badge('pets', f"{state['pet']} 🤚", 'FFB3C6')}
+{badge('bugs_found', f"{state['bug']} 🐞", 'A0E7E5')}
+
+<sub><b>last visitors:</b> {' · '.join(state['visitors'])} &nbsp;(updated {when})</sub>
 
 </div>
-
-**last visitors:** {' · '.join(state['visitors'])} &nbsp;<sub>(updated {when})</sub>
 <!-- COMMIT:END -->"""
 
     with open(README, encoding="utf-8") as f:
