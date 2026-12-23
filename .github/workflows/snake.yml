@@ -1,30 +1,24 @@
-
-name: Generate contribution snake
+name: Snake (lavender theme)
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 */12 * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 permissions:
   contents: write
 
 jobs:
-  generate:
+  snake:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate snake animation
-        uses: Platane/snk@v3
+      - uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: vero0996
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=%23BC7256&color_dots=%23F7EFE3,%23E8D5C0,%23D9B89C,%23A8B397,%23BC7256
+            dist/snake-lavender.svg?color_snake=#FFB3C6&color_dots=#2E2A45,#5B4A8A,#8C6FCF,#B79BF0,#E3D3FF
 
-      - name: Publish animation
-        uses: crazy-max/ghaction-github-pages@v4
+      - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
