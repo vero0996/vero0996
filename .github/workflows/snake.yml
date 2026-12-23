@@ -47,6 +47,13 @@ jobs:
           GH_USER: ${{ github.repository_owner }}
         run: python3 .github/scripts/make_dashboard.py --out dist/dashboard.svg
 
+      - name: Git log card
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/make_gitlog.py dist/gitlog.svg
+
       - name: Repaint the games in the sunset palette
         run: python3 .github/scripts/recolor.py dist
 
