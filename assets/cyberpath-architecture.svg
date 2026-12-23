@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1A1530"/><stop offset="1" stop-color="#231A3D"/></linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#FFE3EC"/></marker>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#FFFFFF" opacity=".05"/></pattern>
+    <style>
+      .n { font: 700 13px 'JetBrains Mono','Cascadia Code','SF Mono',Consolas,monospace; fill: #FFFFFF; }
+      .d { font: 11.5px 'Segoe UI','Helvetica Neue',Arial,sans-serif; fill: #BDB4DD; }
+      .e { font: 10.5px 'JetBrains Mono','Cascadia Code','SF Mono',Consolas,monospace; fill: #FFE3EC; opacity: .85; }
+      .h { font: 500 11px 'JetBrains Mono','Cascadia Code','SF Mono',Consolas,monospace; fill: #A79FC9; letter-spacing: 2px; }
+      .flow { animation: flow 1.2s linear infinite; } @keyframes flow { to { stroke-dashoffset: -20; } }
+      .in { animation: in .8s ease-out both; } @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    </style>
+  </defs>
+  <rect width="900" height="300" rx="18" fill="url(#bg)" stroke="#3A2F5C"/>
+  <rect width="900" height="300" rx="18" fill="url(#dots)"/>
+  <text x="24" y="32" class="h">CYBERPATH · SYSTEM ARCHITECTURE</text>
+  <text x="876" y="32" class="h" text-anchor="end">team of 5 · Rockwell Automation</text>
+  <g class="in" style="animation-delay:0s"><rect x="24" y="56" width="190" height="92" rx="12" fill="#FFFFFF" fill-opacity=".04" stroke="#FFB3C6" stroke-opacity=".7"/><rect x="24" y="56" width="4" height="92" rx="2" fill="#FFB3C6"/><text x="40" y="80" class="n">Unity WebGL game</text><text x="40" y="102" class="d">OT-security tower defense</text><text x="40" y="118" class="d">C# scripts emit match events</text></g>
+  <g class="in" style="animation-delay:0.1s"><rect x="24" y="172" width="190" height="92" rx="12" fill="#FFFFFF" fill-opacity=".04" stroke="#A0E7E5" stroke-opacity=".7"/><rect x="24" y="172" width="4" height="92" rx="2" fill="#A0E7E5"/><text x="40" y="196" class="n">React web app</text><text x="40" y="218" class="d">Vite · Tailwind · Recharts</text><text x="40" y="234" class="d">live KPI dashboard</text></g>
+  <g class="in" style="animation-delay:0.2s"><rect x="318" y="104" width="230" height="112" rx="12" fill="#FFFFFF" fill-opacity=".04" stroke="#C3A6FF" stroke-opacity=".7"/><rect x="318" y="104" width="4" height="112" rx="2" fill="#C3A6FF"/><text x="334" y="128" class="n">Node.js / Express API</text><text x="334" y="150" class="d">11 REST endpoints</text><text x="334" y="166" class="d">bcrypt hashing · reset tokens</text><text x="334" y="182" class="d">role-based access · 4 roles</text></g>
+  <g class="in" style="animation-delay:0.3s"><rect x="650" y="104" width="226" height="112" rx="12" fill="#FFFFFF" fill-opacity=".04" stroke="#FFE5A5" stroke-opacity=".7"/><rect x="650" y="104" width="4" height="112" rx="2" fill="#FFE5A5"/><text x="666" y="128" class="n">PostgreSQL</text><text x="666" y="150" class="d">12-table schema</text><text x="666" y="166" class="d">game events → KPIs</text><text x="666" y="182" class="d">users &amp; roles</text></g>
+  <path d="M214 102 C268 102 268 140 316 140" fill="none" stroke="#FFB3C6" stroke-width="1.6" stroke-dasharray="5 5" class="flow" marker-end="url(#arr)"/><text x="262" y="94" class="e" text-anchor="middle">match events</text>
+  <path d="M214 218 C268 218 268 182 316 182" fill="none" stroke="#A0E7E5" stroke-width="1.6" stroke-dasharray="5 5" class="flow" marker-end="url(#arr)"/><text x="262" y="236" class="e" text-anchor="middle">REST + auth</text>
+  <path d="M548 160 H648" fill="none" stroke="#FFE5A5" stroke-width="1.6" stroke-dasharray="5 5" class="flow" marker-end="url(#arr)"/><text x="598" y="152" class="e" text-anchor="middle">SQL</text>
+  <text x="24" y="284" class="e" style="opacity:.6">every match updates the KPIs in real time · 100% of Rockwell's agreed requirements delivered</text>
+  <text x="876" y="284" class="e" text-anchor="end" style="opacity:.6">backend &amp; web: my part</text>
+</svg>
