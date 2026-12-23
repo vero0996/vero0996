@@ -41,16 +41,16 @@
 
 ```
       /\_/\
-     ( ^.^ )  ✿   "purr. the build is green."
+     ( ^o^ )  ✿   "nom nom. thank you for the fish!"
      /> ♡ <\
 ```
 
-<img src="https://img.shields.io/badge/mood-😺_content-C3A6FF?style=flat-square&labelColor=1A1B27" />
-<img src="https://img.shields.io/badge/fed-0_🐟-FFE5A5?style=flat-square&labelColor=1A1B27" />
-<img src="https://img.shields.io/badge/pets-0_🤚-FFB3C6?style=flat-square&labelColor=1A1B27" />
-<img src="https://img.shields.io/badge/bugs_found-0_🐞-A0E7E5?style=flat-square&labelColor=1A1B27" />
+<img src="https://img.shields.io/badge/mood-%F0%9F%98%BA_content-C3A6FF?style=flat-square&labelColor=1A1B27" />
+<img src="https://img.shields.io/badge/fed-1_%F0%9F%90%9F-FFE5A5?style=flat-square&labelColor=1A1B27" />
+<img src="https://img.shields.io/badge/pets-0_%F0%9F%A4%9A-FFB3C6?style=flat-square&labelColor=1A1B27" />
+<img src="https://img.shields.io/badge/bugs_found-0_%F0%9F%90%9E-A0E7E5?style=flat-square&labelColor=1A1B27" />
 
-<sub><b>last visitors:</b> nobody yet, be the first! ✿</sub>
+<sub><b>last visitors:</b> <a href="https://github.com/vero0996">@vero0996</a> 🐟 &nbsp;(updated Dec 23, 20:30 UTC)</sub>
 
 </div>
 <!-- COMMIT:END -->
