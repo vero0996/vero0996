@@ -1,6 +1,6 @@
 <!-- 🎨 theme "midnight lavender": night #1A1B27 · lavender #C3A6FF · pink #FFB3C6 · mint #A0E7E5 · butter #FFE5A5 · text #E8E3FF -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C3A6FF,50:FFB3C6,100:A0E7E5&height=200&section=header&text=veronaz%20✿&fontSize=62&fontColor=1A1B27&fontAlignY=36&desc=software,%20little%20things%20%26%20a%20cat%20who%20supervises%20everything&descSize=17&descAlignY=58&descColor=1A1B27&animation=fadeIn" width="100%" />
+<img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/header.svg" width="100%" alt="veronaz ✿" />
 
 <div align="center">
 
@@ -138,21 +138,41 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vero0996&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&border_radius=14&bg_color=1A1B27&title_color=C3A6FF&icon_color=FFB3C6&text_color=E8E3FF&ring_color=A0E7E5" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vero0996&layout=compact&langs_count=6&hide_border=true&border_radius=14&bg_color=1A1B27&title_color=C3A6FF&text_color=E8E3FF" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=vero0996&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&border_radius=14&bg_color=1A1B27&title_color=C3A6FF&icon_color=FFB3C6&text_color=E8E3FF" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vero0996&layout=compact&langs_count=6&hide_border=true&border_radius=14&bg_color=1A1B27&title_color=C3A6FF&text_color=E8E3FF&exclude_repo=lab_5_tc2007b,lab_6_tc2007b,lab_9_tc2007b,practica_10_imagenes_fastapi_docker,practica_11,practica_13_ai,tc2007b_lab_2_kotlin-,familias_que_suman_E4,tc2005b_2026_193,tc2005b_2026_CSS_Flexbox" />
 
 <img src="https://streak-stats.demolab.com?user=vero0996&hide_border=true&border_radius=14&background=1A1B27&ring=C3A6FF&fire=FFB3C6&currStreakNum=E8E3FF&currStreakLabel=C3A6FF&sideNums=A0E7E5&sideLabels=E8E3FF&dates=8B86A8&stroke=2E2A45" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vero0996&bg_color=1A1B27&color=E8E3FF&line=C3A6FF&point=FFB3C6&area=true&area_color=C3A6FF&title_color=C3A6FF&hide_border=true&radius=14&custom_title=my%20commits%20this%20month" width="100%" />
-
 </div>
 
-## <img src="https://img.shields.io/badge/-🐍-C3A6FF?style=flat-square" height="22" /> Commit's arch-enemy: the snake that eats my commits
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C3A6FF,50:FFB3C6,100:A0E7E5&height=3" width="100%" />
 
-<div align="center">
+## <img src="https://img.shields.io/badge/-🎮-C3A6FF?style=flat-square" height="22" /> the contribution arcade <sub><sup>(pick a game)</sup></sub>
 
-<img src="https://raw.githubusercontent.com/vero0996/vero0996/output/snake-lavender.svg" alt="snake eating my contributions" width="100%" />
+<sub>every green square is a day I coded. these games eat them, updated twice a day ✿</sub>
 
-</div>
+<details open>
+<summary><b>🐍 snake</b> · Commit's arch-enemy</summary>
+<br>
+<div align="center"><img src="https://raw.githubusercontent.com/vero0996/vero0996/output/snake-lavender.svg" alt="snake eating my contributions" width="100%" /></div>
+</details>
+
+<details>
+<summary><b>👻 pac-man</b> · chomping my commits</summary>
+<br>
+<div align="center"><img src="https://raw.githubusercontent.com/vero0996/vero0996/output/pacman-contribution-graph-dark.svg" alt="pac-man eating my contributions" width="100%" /></div>
+</details>
+
+<details>
+<summary><b>🧱 breakout</b> · smashing my commits</summary>
+<br>
+<div align="center"><img src="https://raw.githubusercontent.com/vero0996/vero0996/output/breakout-contribution-graph-dark.svg" alt="breakout with my contributions" width="100%" /></div>
+</details>
+
+<details>
+<summary><b>🏙️ 3D city</b> · my year of code as buildings</summary>
+<br>
+<div align="center"><img src="https://raw.githubusercontent.com/vero0996/vero0996/output/profile-night-rainbow.svg" alt="3D contribution city" width="100%" /></div>
+</details>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A0E7E5,50:FFB3C6,100:C3A6FF&height=120&section=footer&text=thanks%20for%20visiting%20✿&fontSize=22&fontColor=1A1B27&fontAlignY=68" width="100%" />
