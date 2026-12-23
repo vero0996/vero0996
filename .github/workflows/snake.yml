@@ -1,4 +1,4 @@
-name: Arcade (snake, pac-man, breakout, 3D city)
+name: Arcade + dashboard
 
 on:
   schedule:
@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - uses: actions/checkout@v4
+
       - name: Pac-man and breakout
         uses: abozanona/pacman-contribution-graph@main
         with:
@@ -37,6 +39,13 @@ jobs:
           mkdir -p dist
           cp profile-3d-contrib/*.svg dist/ || true
           ls -la dist
+
+      - name: Sunset dashboard
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python3 .github/scripts/make_dashboard.py --out dist/dashboard.svg
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
