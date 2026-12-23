@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C3A6FF"/>
+      <stop offset="0.5" stop-color="#FFB3C6"/>
+      <stop offset="1" stop-color="#A0E7E5"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1A1B27" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#1A1B27" stop-opacity="0.1"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="900" height="240" rx="22"/></clipPath>
+    <style>
+      .title { font: 800 64px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #1A1B27; letter-spacing: 1px; }
+      .sub   { font: 600 18px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #1A1B27; opacity: .8; }
+      .pill  { font: 700 13px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #E8E3FF; letter-spacing: .5px; }
+      .rise  { animation: rise 1s ease-out both; }
+      .rise2 { animation: rise 1s .3s ease-out both; }
+      .rise3 { animation: rise 1s .6s ease-out both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+      .w1 { animation: drift 9s linear infinite; }
+      .w2 { animation: drift 14s linear infinite reverse; }
+      @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-900px); } }
+      .spark { animation: twinkle 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .s2 { animation-delay: .6s; } .s3 { animation-delay: 1.2s; } .s4 { animation-delay: 1.8s; }
+      @keyframes twinkle { 0%,100% { opacity: .15; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+      .eye { animation: blink 4s infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes blink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+      .tail { animation: wag 1.6s ease-in-out infinite; transform-origin: 790px 178px; }
+      @keyframes wag { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(14deg); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="900" height="240" fill="url(#sky)"/>
+
+    <!-- drifting waves -->
+    <g class="w2"><path fill="url(#wave)" d="M0 190 Q112 160 225 190 T450 190 T675 190 T900 190 T1125 190 T1350 190 T1575 190 T1800 190 V240 H0Z"/></g>
+    <g class="w1"><path fill="#1A1B27" fill-opacity=".14" d="M0 205 Q112 180 225 205 T450 205 T675 205 T900 205 T1125 205 T1350 205 T1575 205 T1800 205 V240 H0Z"/></g>
+
+    <!-- sparkles -->
+    <g fill="#FFFFFF">
+      <path class="spark"    d="M70 45 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+      <path class="spark s2" d="M640 40 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/>
+      <path class="spark s3" d="M560 150 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/>
+      <path class="spark s4" d="M860 60 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z"/>
+      <path class="spark s2" d="M120 175 l3 6 6 3 -6 3 -3 6 -3 -6 -6 -3 6 -3z"/>
+    </g>
+
+    <!-- text -->
+    <text x="64" y="108" class="title rise">veronaz ✿</text>
+    <text x="66" y="142" class="sub rise2">software, little things &amp; a cat who supervises everything</text>
+    <g class="rise3">
+      <rect x="64" y="160" width="190" height="28" rx="14" fill="#1A1B27"/>
+      <text x="159" y="179" class="pill" text-anchor="middle">🌊 backend · AI · robots</text>
+      <rect x="264" y="160" width="208" height="28" rx="14" fill="#1A1B27"/>
+      <text x="368" y="179" class="pill" text-anchor="middle">🌷 open to Summer 2027</text>
+    </g>
+
+    <!-- Commit the cat -->
+    <g transform="translate(0,4)">
+      <path class="tail" d="M790 178 q34 -6 30 -44 q-2 -12 -10 -8 q6 30 -24 40z" fill="#1A1B27"/>
+      <ellipse cx="760" cy="168" rx="44" ry="34" fill="#1A1B27"/>
+      <circle cx="742" cy="118" r="32" fill="#1A1B27"/>
+      <path d="M716 102 l4 -30 20 20z M768 102 l-4 -30 -20 20z" fill="#1A1B27"/>
+      <path d="M721 98 l3 -16 10 11z M763 98 l-3 -16 -10 11z" fill="#FFB3C6"/>
+      <ellipse class="eye" cx="731" cy="117" rx="5" ry="7" fill="#A0E7E5"/>
+      <ellipse class="eye" cx="753" cy="117" rx="5" ry="7" fill="#A0E7E5"/>
+      <path d="M738 128 l4 4 4 -4z" fill="#FFB3C6"/>
+      <path d="M712 128 h-16 M712 133 h-15 M772 128 h16 M772 133 h15" stroke="#C3A6FF" stroke-width="1.5" stroke-linecap="round"/>
+      <rect x="725" y="196" width="16" height="10" rx="5" fill="#1A1B27"/>
+      <rect x="760" y="196" width="16" height="10" rx="5" fill="#1A1B27"/>
+    </g>
+  </g>
+</svg>
