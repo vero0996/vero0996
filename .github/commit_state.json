@@ -1,9 +1,14 @@
 {
   "feed": 1,
-  "pet": 0,
+  "pet": 1,
   "bug": 0,
-  "last": "feed",
+  "last": "pet",
   "log": [
+    {
+      "user": "vero0996",
+      "did": "pet",
+      "at": "2026-12-23T21:13+00:00"
+    },
     {
       "user": "vero0996",
       "did": "fed",

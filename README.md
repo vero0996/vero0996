@@ -26,7 +26,7 @@
 <sub>Commit reacts to you: click a button below, and in about a minute a bot redraws him, thanks you and closes the issue.</sub>
 
 <!-- COMMIT:START -->
-<img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/commit.svg?v=1" width="100%" alt="Commit the cat, mood and visit counters" />
+<img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/commit.svg?v=2" width="100%" alt="Commit the cat, mood and visit counters" />
 <!-- COMMIT:END -->
 
 <div align="center">

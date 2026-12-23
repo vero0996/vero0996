@@ -36,18 +36,18 @@
       <g transform="translate(0,0)">
         <circle r="18"/><path d="M-16 -8 l2 -18 12 11z M16 -8 l-2 -18 -12 11z"/>
         <path d="M-12 -11 l1 -9 6 6z M12 -11 l-1 -9 -6 6z" fill="#FFB3C6" opacity=".8"/>
-        <ellipse class="eye" cx="-7" cy="-2" rx="2.6" ry="3.4" fill="#FFE5A5"/><ellipse class="eye" cx="7" cy="-2" rx="2.6" ry="3.4" fill="#FFE5A5"/>
+        <path d="M-11 -2 q4 -5 8 0 M3 -2 q4 -5 8 0" stroke="#FFB3C6" stroke-width="2.2" fill="none" stroke-linecap="round"/>
         <path d="M-2 5 l2 2 2 -2z" fill="#FFB3C6"/>
-        <g transform="translate(46,-12)"><g class="float"><path d="M-10 0 q10 -9 18 0 q-8 9 -18 0z" fill="#FFE5A5"/><path d="M8 0 l7 -6 v12z" fill="#FFE5A5"/><circle cx="-5" cy="-1" r="1.2" fill="#0D0A1C"/></g></g>
+        <path class="float" d="M34 -34 c-3 -5 -10 -2 -6 4 l6 6 6 -6 c4 -6 -3 -9 -6 -4z" fill="#FFB3C6"/><path class="float d2" d="M48 -14 c-2 -3 -7 -1 -4 3 l4 4 4 -4 c3 -4 -2 -6 -4 -3z" fill="#FFB3C6"/>
       </g>
     </g>
     <!-- speech bubble -->
     <g class="bub">
-      <path d="M300 56 h315 a14 14 0 0 1 14 14 v20 a14 14 0 0 1 -14 14 h-315 a14 14 0 0 1 -14 -14 v-8 l-16 -6 l16 -4 v-2 a14 14 0 0 1 14 -14z" fill="#FFFFFF" fill-opacity=".07" stroke="#FFB3C6" stroke-opacity=".5"/>
-      <text x="312" y="86" class="q">"nom nom. thank you for the fish!"</text>
+      <path d="M300 56 h224 a14 14 0 0 1 14 14 v20 a14 14 0 0 1 -14 14 h-224 a14 14 0 0 1 -14 -14 v-8 l-16 -6 l16 -4 v-2 a14 14 0 0 1 14 -14z" fill="#FFFFFF" fill-opacity=".07" stroke="#FFB3C6" stroke-opacity=".5"/>
+      <text x="312" y="86" class="q">"purrrrr. ok, one more."</text>
     </g>
-    <text x="300" y="148" class="m">last visitors: @vero0996 fed</text>
-    <g transform="translate(300,176)"><rect width="126" height="26" rx="13" fill="#FFFFFF" fill-opacity=".05" stroke="#C3A6FF" stroke-opacity=".6"/><text x="14" y="17" class="k">mood</text><text x="112" y="17" text-anchor="end" class="v" fill="#C3A6FF">content</text></g><g transform="translate(435.8,176)"><rect width="71" height="26" rx="13" fill="#FFFFFF" fill-opacity=".05" stroke="#FFE5A5" stroke-opacity=".6"/><text x="14" y="17" class="k">fed</text><text x="57" y="17" text-anchor="end" class="v" fill="#FFE5A5">1</text></g><g transform="translate(517.0,176)"><rect width="79" height="26" rx="13" fill="#FFFFFF" fill-opacity=".05" stroke="#FFB3C6" stroke-opacity=".6"/><text x="14" y="17" class="k">pets</text><text x="65" y="17" text-anchor="end" class="v" fill="#FFB3C6">0</text></g><g transform="translate(606.0,176)"><rect width="126" height="26" rx="13" fill="#FFFFFF" fill-opacity=".05" stroke="#A0E7E5" stroke-opacity=".6"/><text x="14" y="17" class="k">bugs found</text><text x="112" y="17" text-anchor="end" class="v" fill="#A0E7E5">0</text></g>
+    <text x="300" y="148" class="m">last visitors: @vero0996 pet · @vero0996 fed</text>
+    <g transform="translate(300,176)"><rect width="126" height="26" rx="13" fill="#FFFFFF" fill-opacity=".05" stroke="#C3A6FF" stroke-opacity=".6"/><text x="14" y="17" class="k">mood</text><text x="112" y="17" text-anchor="end" class="v" fill="#C3A6FF">content</text></g><g transform="translate(435.8,176)"><rect width="71" height="26" rx="13" fill="#FFFFFF" fill-opacity=".05" stroke="#FFE5A5" stroke-opacity=".6"/><text x="14" y="17" class="k">fed</text><text x="57" y="17" text-anchor="end" class="v" fill="#FFE5A5">1</text></g><g transform="translate(517.0,176)"><rect width="79" height="26" rx="13" fill="#FFFFFF" fill-opacity=".05" stroke="#FFB3C6" stroke-opacity=".6"/><text x="14" y="17" class="k">pets</text><text x="65" y="17" text-anchor="end" class="v" fill="#FFB3C6">1</text></g><g transform="translate(606.0,176)"><rect width="126" height="26" rx="13" fill="#FFFFFF" fill-opacity=".05" stroke="#A0E7E5" stroke-opacity=".6"/><text x="14" y="17" class="k">bugs found</text><text x="112" y="17" text-anchor="end" class="v" fill="#A0E7E5">0</text></g>
     <text x="28" y="30" class="h">~/commit · chief bug inspector</text>
   </g>
 </svg>
