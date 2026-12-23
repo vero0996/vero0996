@@ -25,10 +25,10 @@ FACES = {
     "bug": ("( o.O )", "a bug! *pounces* ...squashed."),
 }
 MOODS = [  # (minimum total interactions, mood)
-    (0, "😺 content"),
-    (10, "😸 happy"),
-    (25, "😻 adoring"),
-    (50, "🐯 legendary"),
+    (0, "content"),
+    (10, "happy"),
+    (25, "adoring"),
+    (50, "legendary"),
 ]
 
 
@@ -51,8 +51,8 @@ def main():
 
     state = load_state()
     state[action] = state.get(action, 0) + 1
-    emoji = {"feed": "🐟", "pet": "🤚", "bug": "🐞"}[action]
-    state["visitors"] = ([f'<a href="https://github.com/{user}">@{user}</a> {emoji}']
+    emoji = {"feed": "fed", "pet": "pet", "bug": "bug"}[action]
+    state["visitors"] = ([f'<a href="https://github.com/{user}">@{user}</a> <sub>{emoji}</sub>']
                          + state.get("visitors", []))[:5]
 
     total = state["feed"] + state["pet"] + state["bug"]
@@ -70,14 +70,14 @@ def main():
 
 ```
       /\\_/\\
-     {face}  ✿   "{quote}"
+     {face}     "{quote}"
      /> ♡ <\\
 ```
 
 {badge('mood', mood, 'C3A6FF')}
-{badge('fed', f"{state['feed']} 🐟", 'FFE5A5')}
-{badge('pets', f"{state['pet']} 🤚", 'FFB3C6')}
-{badge('bugs_found', f"{state['bug']} 🐞", 'A0E7E5')}
+{badge('fed', str(state['feed']), 'FFE5A5')}
+{badge('pets', str(state['pet']), 'FFB3C6')}
+{badge('bugs_found', str(state['bug']), 'A0E7E5')}
 
 <sub><b>last visitors:</b> {' · '.join(state['visitors'])} &nbsp;(updated {when})</sub>
 
@@ -95,7 +95,7 @@ def main():
 
     with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a") as out:
         out.write("valid=true\n")
-        out.write(f"reply=Commit says: \"{quote}\" {emoji} Thanks @{user}! "
+        out.write(f"reply=Commit says: \"{quote}\" Thanks @{user}! "
                   f"Your visit is now on the profile.\n")
 
 
