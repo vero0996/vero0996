@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=C3A6FF&center=true&vCenter=true&width=640&lines=hi%2C+i'm+vero+%E2%9C%BF;Computational+Tech+%40+Tec+de+Monterrey+'28;backend+%C2%B7+AI+%C2%B7+underwater+robots+%F0%9F%8C%8A;seeking+Summer+2027+internships+%F0%9F%8C%B7" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=C3A6FF&center=true&vCenter=true&width=640&lines=hi%2C+i'm+vero+%E2%9C%BF;Computational+Tech+%40+Tec+de+Monterrey+'28;backend+%C2%B7+AI+%C2%B7+underwater+robots+%F0%9F%8C%8A" alt="typing intro" />
 
 <a href="https://vero0996.github.io"><img src="https://img.shields.io/badge/🕹️_my_arcade-C3A6FF?style=for-the-badge&labelColor=1A1B27" /></a>
 <a href="mailto:wab5119@gmail.com"><img src="https://img.shields.io/badge/✉️_email_me-FFB3C6?style=for-the-badge&labelColor=1A1B27" /></a>
@@ -26,7 +26,6 @@
 | 🎓 | **B.Eng. Computational Technologies** @ Tec de Monterrey · Jun 2028 · Academic Talent Scholarship |
 | 🔌 | taught IoT & ESP32 to 24 public-school students with SMALC |
 | 🗣️ | Spanish (native) · English (C1) · French (B2) |
-| 🌍 | **looking for Summer 2027 SWE / AI internships** |
 
 </div>
 
