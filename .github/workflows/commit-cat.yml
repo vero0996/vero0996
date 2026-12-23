@@ -1,0 +1,53 @@
+name: Commit the cat
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: commit-cat
+  cancel-in-progress: false
+
+jobs:
+  react:
+    if: startsWith(github.event.issue.title, 'commit:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update Commit
+        id: cat
+        env:
+          TITLE: ${{ github.event.issue.title }}
+          USER_LOGIN: ${{ github.event.issue.user.login }}
+        run: |
+          export ACTION="${TITLE#commit:}"
+          python3 .github/scripts/commit_cat.py
+
+      - name: Push README
+        if: steps.cat.outputs.valid == 'true'
+        run: |
+          git config user.name "commit-the-cat[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md .github/commit_state.json
+          git commit -m "🐱 Commit reacted to a visitor"
+          git pull --rebase
+          git push
+
+      - name: Thank the visitor and close the issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE: ${{ github.event.issue.number }}
+          REPLY: ${{ steps.cat.outputs.reply }}
+          VALID: ${{ steps.cat.outputs.valid }}
+        run: |
+          if [ "$VALID" = "true" ]; then
+            gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body "$REPLY"
+          else
+            gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body "Commit only knows: commit: feed, commit: pet, commit: bug 🐱"
+          fi
+          gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY"
