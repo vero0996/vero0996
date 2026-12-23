@@ -33,8 +33,8 @@ jobs:
         run: |
           git config user.name "commit-the-cat[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md .github/commit_state.json
-          git commit -m "🐱 Commit reacted to a visitor"
+          git add README.md .github/commit_state.json assets/commit.svg
+          git commit -m "Commit reacted to a visitor"
           git pull --rebase
           git push
 
@@ -48,6 +48,6 @@ jobs:
           if [ "$VALID" = "true" ]; then
             gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body "$REPLY"
           else
-            gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body "Commit only knows: commit: feed, commit: pet, commit: bug 🐱"
+            gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body "Commit only knows: commit: feed, commit: pet, commit: bug"
           fi
           gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY"
