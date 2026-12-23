@@ -1,15 +1,15 @@
-<!-- 🎨 theme "midnight lavender": night #1A1B27 · lavender #C3A6FF · pink #FFB3C6 · mint #A0E7E5 · butter #FFE5A5 · text #E8E3FF -->
+<!-- 🎨 theme "sunset terminal": night #0D0A1C · lavender #C3A6FF · pink #FFB3C6 · mint #A0E7E5 · butter #FFE5A5 -->
 
-<img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/header.svg" width="100%" alt="veronaz ✿" />
+<img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/hero.svg" width="100%" alt="Verónica Zapata · backend, AI & underwater robotics" />
+
+<img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/terminal.svg" width="100%" alt="vero@commit ~ $ whoami" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=C3A6FF&center=true&vCenter=true&width=640&lines=hi%2C+i'm+vero+%E2%9C%BF;Computational+Tech+%40+Tec+de+Monterrey+'28;backend+%C2%B7+AI+%C2%B7+underwater+robots+%F0%9F%8C%8A" alt="typing intro" />
-
-<a href="https://vero0996.github.io"><img src="https://img.shields.io/badge/🕹️_my_arcade-C3A6FF?style=for-the-badge&labelColor=1A1B27" /></a>
-<a href="mailto:wab5119@gmail.com"><img src="https://img.shields.io/badge/✉️_email_me-FFB3C6?style=for-the-badge&labelColor=1A1B27" /></a>
-<!-- add your LinkedIn: <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/💼_linkedin-A0E7E5?style=for-the-badge&labelColor=1A1B27" /></a> -->
-<img src="https://komarev.com/ghpvc/?username=vero0996&color=FFE5A5&style=for-the-badge&label=👀+visitors" />
+<a href="https://www.linkedin.com/in/ver%C3%B3nica-zapata-5062ab389"><img src="https://img.shields.io/badge/LinkedIn-C3A6FF?style=for-the-badge&logo=linkedin&logoColor=1A1B27&labelColor=C3A6FF" /></a>
+<a href="mailto:wab5119@gmail.com"><img src="https://img.shields.io/badge/email-FFB3C6?style=for-the-badge&logo=gmail&logoColor=1A1B27" /></a>
+<a href="https://vero0996.github.io"><img src="https://img.shields.io/badge/arcade-A0E7E5?style=for-the-badge&logo=githubpages&logoColor=1A1B27" /></a>
+<img src="https://komarev.com/ghpvc/?username=vero0996&color=FFE5A5&style=for-the-badge&label=visitors" />
 
 </div>
 
@@ -133,16 +133,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:C3A6FF,50:FFB3C6,100:A0E7E5&height=3" width="100%" />
 
-## <img src="https://img.shields.io/badge/-📊-FFE5A5?style=flat-square" height="22" /> stats
+## <img src="https://img.shields.io/badge/-📊-FFE5A5?style=flat-square" height="22" /> dashboard
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vero0996&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&border_radius=14&bg_color=1A1B27&title_color=C3A6FF&icon_color=FFB3C6&text_color=E8E3FF" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vero0996&layout=compact&langs_count=6&hide_border=true&border_radius=14&bg_color=1A1B27&title_color=C3A6FF&text_color=E8E3FF&exclude_repo=lab_5_tc2007b,lab_6_tc2007b,lab_9_tc2007b,practica_10_imagenes_fastapi_docker,practica_11,practica_13_ai,tc2007b_lab_2_kotlin-,familias_que_suman_E4,tc2005b_2026_193,tc2005b_2026_CSS_Flexbox" />
-
-<img src="https://streak-stats.demolab.com?user=vero0996&hide_border=true&border_radius=14&background=1A1B27&ring=C3A6FF&fire=FFB3C6&currStreakNum=E8E3FF&currStreakLabel=C3A6FF&sideNums=A0E7E5&sideLabels=E8E3FF&dates=8B86A8&stroke=2E2A45" />
-
-</div>
+<img src="https://raw.githubusercontent.com/vero0996/vero0996/output/dashboard.svg" width="100%" alt="contributions, streaks and languages" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:C3A6FF,50:FFB3C6,100:A0E7E5&height=3" width="100%" />
 
@@ -174,4 +167,4 @@
 <div align="center"><img src="https://raw.githubusercontent.com/vero0996/vero0996/output/profile-night-rainbow.svg" alt="3D contribution city" width="100%" /></div>
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A0E7E5,50:FFB3C6,100:C3A6FF&height=120&section=footer&text=thanks%20for%20visiting%20✿&fontSize=22&fontColor=1A1B27&fontAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B1C4D,50:E07BA6,100:FFD6A5&height=120&section=footer&text=thanks%20for%20visiting%20✿&fontSize=22&fontColor=FFF1F6&fontAlignY=68" width="100%" />
