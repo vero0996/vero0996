@@ -10,7 +10,7 @@
 
 <a href="https://www.linkedin.com/in/ver%C3%B3nica-zapata-5062ab389"><img src="https://img.shields.io/badge/LinkedIn-C3A6FF?style=for-the-badge&logo=linkedin&logoColor=1A1B27" /></a>
 <a href="mailto:wab5119@gmail.com"><img src="https://img.shields.io/badge/email-FFB3C6?style=for-the-badge&logo=gmail&logoColor=1A1B27" /></a>
-<a href="https://github.com/vero0996/vero0996/blob/main/assets/Veronica_Zapata_CV.pdf"><img src="https://img.shields.io/badge/résumé-FFE5A5?style=for-the-badge&logo=readthedocs&logoColor=1A1B27" /></a>
+<a href="https://github.com/vero0996/vero0996/blob/main/Veronica_Zapata_CV.pdf"><img src="https://img.shields.io/badge/résumé-FFE5A5?style=for-the-badge&logo=readthedocs&logoColor=1A1B27" /></a>
 <a href="https://vero0996.github.io"><img src="https://img.shields.io/badge/arcade_site-A0E7E5?style=for-the-badge&logo=githubpages&logoColor=1A1B27" /></a>
 
 </div>
