@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64">
+  <defs><style>
+    .t { font: 600 11px 'JetBrains Mono','Cascadia Code','SF Mono',Consolas,monospace; fill: #FFFFFF; letter-spacing: .6px; }
+    .s { font: 11px 'JetBrains Mono','Cascadia Code','SF Mono',Consolas,monospace; fill: #A79FC9; }
+    .h { font: 600 11px 'JetBrains Mono','Cascadia Code','SF Mono',Consolas,monospace; fill: #A0E7E5; letter-spacing: 1.4px; }
+    .p { animation: p 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes p { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(1.6); } }
+  </style></defs>
+  <rect x=".5" y=".5" width="899" height="63" rx="12" fill="#14112A" stroke="#3A2F5C"/>
+  <circle cx="24" cy="32" r="4" fill="#A0E7E5" class="p"/><circle cx="24" cy="32" r="4" fill="#A0E7E5"/>
+  <text x="38" y="36" class="h">ALL SYSTEMS OPERATIONAL</text>
+  <path d="M232 16 V48" stroke="#3A2F5C"/>
+
+  <circle cx="250" cy="32" r="3.5" fill="#A0E7E5"/><text x="260" y="29" class="t">VantTec AUV</text><text x="260" y="44" class="s">in development</text>
+  <circle cx="412" cy="32" r="3.5" fill="#FFE5A5"/><text x="422" y="29" class="t">RoboSub 2026</text><text x="422" y="44" class="s">3rd · MathWorks Sim</text>
+  <circle cx="574" cy="32" r="3.5" fill="#FFB3C6"/><text x="584" y="29" class="t">IFE Data Hub</text><text x="584" y="44" class="s">LLM / RAG research</text>
+  <circle cx="736" cy="32" r="3.5" fill="#C3A6FF"/><text x="746" y="29" class="t">Tec de Monterrey</text><text x="746" y="44" class="s">B.Eng. · class of 2028</text>
+</svg>
