@@ -2,14 +2,16 @@
 
 <img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/hero.svg" width="100%" alt="Verónica Zapata · backend, AI & underwater robotics" />
 
+<img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/status.svg" width="100%" alt="status: VantTec AUV in development · RoboSub 2026 3rd place · IFE Data Hub · Tec de Monterrey 2028" />
+
 <img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/terminal.svg?v=2" width="100%" alt="vero@commit ~ $ whoami" />
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/ver%C3%B3nica-zapata-5062ab389"><img src="https://img.shields.io/badge/LinkedIn-C3A6FF?style=for-the-badge&logo=linkedin&logoColor=1A1B27" /></a>
 <a href="mailto:wab5119@gmail.com"><img src="https://img.shields.io/badge/email-FFB3C6?style=for-the-badge&logo=gmail&logoColor=1A1B27" /></a>
-<a href="https://vero0996.github.io"><img src="https://img.shields.io/badge/arcade-A0E7E5?style=for-the-badge&logo=githubpages&logoColor=1A1B27" /></a>
-<img src="https://komarev.com/ghpvc/?username=vero0996&color=FFE5A5&style=for-the-badge&label=visitors" />
+<a href="https://github.com/vero0996/vero0996/blob/main/assets/Veronica_Zapata_CV.pdf"><img src="https://img.shields.io/badge/résumé-FFE5A5?style=for-the-badge&logo=readthedocs&logoColor=1A1B27" /></a>
+<a href="https://vero0996.github.io"><img src="https://img.shields.io/badge/arcade_site-A0E7E5?style=for-the-badge&logo=githubpages&logoColor=1A1B27" /></a>
 
 </div>
 
@@ -18,24 +20,6 @@
 ### `~/now`
 
 <img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/now.svg" width="100%" alt="now: VantTec software lead, IFE Data Hub intern, Tec de Monterrey 2028" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C3A6FF,50:FFB3C6,100:A0E7E5&height=2" width="100%" />
-
-### `~/commit`
-
-<sub>Commit reacts to you: click a button below, and in about a minute a bot redraws him, thanks you and closes the issue.</sub>
-
-<!-- COMMIT:START -->
-<img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/commit.svg?v=3" width="100%" alt="Commit the cat, mood and visit counters" />
-<!-- COMMIT:END -->
-
-<div align="center">
-
-[![feed](https://img.shields.io/badge/feed_Commit-FFE5A5?style=for-the-badge)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+feed&body=Just+click+the+green+%22Create%22+button.+Commit+will+react+in+about+a+minute.)
-[![pet](https://img.shields.io/badge/pet_Commit-FFB3C6?style=for-the-badge)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+pet&body=Just+click+the+green+%22Create%22+button.+Commit+will+react+in+about+a+minute.)
-[![bug](https://img.shields.io/badge/hand_Commit_a_bug-A0E7E5?style=for-the-badge)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+bug&body=Just+click+the+green+%22Create%22+button.+Commit+will+inspect+it.)
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:C3A6FF,50:FFB3C6,100:A0E7E5&height=2" width="100%" />
 
@@ -48,6 +32,8 @@
 > **what** · gamified cybersecurity training platform for Rockwell Automation: a Unity WebGL game + a React site + a real-time KPI dashboard<br>
 > **my part** · backend & web dev in a team of 5: Node.js/Express REST API (11 endpoints), 12-table PostgreSQL schema, JWT auth + bcrypt + RBAC (4 roles), C# scripts that send in-game events to the API<br>
 > **result** · KPIs update live after every match · delivered 100% of Rockwell's agreed requirements
+
+<img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/cyberpath-architecture.svg" width="100%" alt="CyberPath architecture: Unity WebGL game and React app talk to a Node.js/Express API backed by PostgreSQL" />
 
 <a href="https://github.com/vero0996/Cyberpath_FULLSTACK_2"><img src="https://img.shields.io/badge/full--stack_repo_→-C3A6FF?style=flat-square" /></a>
 <a href="https://github.com/vero0996/Cyberpath"><img src="https://img.shields.io/badge/game_repo_→-C3A6FF?style=flat-square" /></a>
@@ -107,6 +93,30 @@
 ### `~/dashboard`
 
 <img src="https://raw.githubusercontent.com/vero0996/vero0996/output/dashboard.svg" width="100%" alt="contributions, streaks and languages" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C3A6FF,50:FFB3C6,100:A0E7E5&height=2" width="100%" />
+
+### `~/git-log` <sub>my latest public commits, refreshed twice a day</sub>
+
+<img src="https://raw.githubusercontent.com/vero0996/vero0996/output/gitlog.svg" width="100%" alt="latest commits" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:C3A6FF,50:FFB3C6,100:A0E7E5&height=2" width="100%" />
+
+### `~/commit`
+
+<sub>Commit reacts to you: click a button below, and in about a minute a bot redraws him, thanks you and closes the issue.</sub>
+
+<!-- COMMIT:START -->
+<img src="https://raw.githubusercontent.com/vero0996/vero0996/main/assets/commit.svg?v=3" width="100%" alt="Commit the cat, mood and visit counters" />
+<!-- COMMIT:END -->
+
+<div align="center">
+
+[![feed](https://img.shields.io/badge/feed_Commit-FFE5A5?style=for-the-badge)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+feed&body=Just+click+the+green+%22Create%22+button.+Commit+will+react+in+about+a+minute.)
+[![pet](https://img.shields.io/badge/pet_Commit-FFB3C6?style=for-the-badge)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+pet&body=Just+click+the+green+%22Create%22+button.+Commit+will+react+in+about+a+minute.)
+[![bug](https://img.shields.io/badge/hand_Commit_a_bug-A0E7E5?style=for-the-badge)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+bug&body=Just+click+the+green+%22Create%22+button.+Commit+will+inspect+it.)
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:C3A6FF,50:FFB3C6,100:A0E7E5&height=2" width="100%" />
 
