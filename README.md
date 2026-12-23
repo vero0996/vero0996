@@ -57,9 +57,9 @@
 
 <div align="center">
 
-[![feed](https://img.shields.io/badge/🐟_feed_Commit-FFE5A5?style=for-the-badge&labelColor=1A1B27)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+feed&body=Just+click+%22Submit+new+issue%22.+Commit+will+react+in+about+a+minute+%F0%9F%90%9F)
-[![pet](https://img.shields.io/badge/🤚_pet_Commit-FFB3C6?style=for-the-badge&labelColor=1A1B27)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+pet&body=Just+click+%22Submit+new+issue%22.+Commit+will+react+in+about+a+minute+%F0%9F%A4%9A)
-[![bug](https://img.shields.io/badge/🐞_hand_Commit_a_bug-A0E7E5?style=for-the-badge&labelColor=1A1B27)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+bug&body=Just+click+%22Submit+new+issue%22.+Commit+will+inspect+it+%F0%9F%90%9E)
+[![feed](https://img.shields.io/badge/🐟_feed_Commit-FFE5A5?style=for-the-badge&labelColor=1A1B27)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+feed&body=Just+click+the+green+%22Create%22+button.+Commit+will+react+in+about+a+minute+%F0%9F%90%9F)
+[![pet](https://img.shields.io/badge/🤚_pet_Commit-FFB3C6?style=for-the-badge&labelColor=1A1B27)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+pet&body=Just+click+the+green+%22Create%22+button.+Commit+will+react+in+about+a+minute+%F0%9F%A4%9A)
+[![bug](https://img.shields.io/badge/🐞_hand_Commit_a_bug-A0E7E5?style=for-the-badge&labelColor=1A1B27)](https://github.com/vero0996/vero0996/issues/new?title=commit%3A+bug&body=Just+click+the+green+%22Create%22+button.+Commit+will+inspect+it+%F0%9F%90%9E)
 
 </div>
 
