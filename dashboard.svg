@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A1530"/><stop offset="1" stop-color="#231A3D"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB3C6" stop-opacity=".55"/><stop offset="1" stop-color="#C3A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C3A6FF"/><stop offset=".6" stop-color="#FFB3C6"/><stop offset="1" stop-color="#FFD6A5"/>
+    </linearGradient>
+    <style>
+      .k  { font: 600 11px 'Segoe UI','Helvetica Neue',Arial,sans-serif; fill: #A79FC9; letter-spacing: 1.6px; }
+      .v  { font: 300 34px 'Segoe UI Light','Helvetica Neue',Arial,sans-serif; fill: #FFFFFF; }
+      .s  { font: 12px 'Segoe UI','Helvetica Neue',Arial,sans-serif; fill: #CFC6EE; }
+      .m  { font: 11px 'JetBrains Mono','Cascadia Code',Consolas,monospace; fill: #8B86A8; }
+      .card { fill: #FFFFFF; fill-opacity: .04; stroke: #FFFFFF; stroke-opacity: .08; }
+      .in { animation: in .9s ease-out both; }
+      @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      .draw { stroke-dasharray: 2000; stroke-dashoffset: 2000; animation: draw 2.2s .4s ease-out forwards; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+  <rect width="900" height="300" rx="18" fill="url(#bg)" stroke="#3A2F5C"/>
+
+  <g class="in" style="animation-delay:0.00s">
+    <rect x="24" y="22" width="160" height="92" rx="12" class="card"/>
+    <rect x="38" y="36" width="18" height="3" rx="1.5" fill="#C3A6FF"/>
+    <text x="38" y="56" class="k">CONTRIBUTIONS</text>
+    <text x="38" y="90" class="v">414</text>
+    <text x="38" y="106" class="s">last 12 months</text>
+  </g>
+  <g class="in" style="animation-delay:0.12s">
+    <rect x="196" y="22" width="160" height="92" rx="12" class="card"/>
+    <rect x="210" y="36" width="18" height="3" rx="1.5" fill="#FFB3C6"/>
+    <text x="210" y="56" class="k">CURRENT STREAK</text>
+    <text x="210" y="90" class="v">0</text>
+    <text x="210" y="106" class="s">days in a row</text>
+  </g>
+  <g class="in" style="animation-delay:0.24s">
+    <rect x="368" y="22" width="160" height="92" rx="12" class="card"/>
+    <rect x="382" y="36" width="18" height="3" rx="1.5" fill="#A0E7E5"/>
+    <text x="382" y="56" class="k">LONGEST STREAK</text>
+    <text x="382" y="90" class="v">8</text>
+    <text x="382" y="106" class="s">days</text>
+  </g>
+  <g class="in" style="animation-delay:0.36s">
+    <rect x="540" y="22" width="160" height="92" rx="12" class="card"/>
+    <rect x="554" y="36" width="18" height="3" rx="1.5" fill="#FFE5A5"/>
+    <text x="554" y="56" class="k">ACTIVE DAYS</text>
+    <text x="554" y="90" class="v">63</text>
+    <text x="554" y="106" class="s">this year</text>
+  </g>
+  <g class="in" style="animation-delay:0.48s">
+    <rect x="712" y="22" width="160" height="92" rx="12" class="card"/>
+    <rect x="726" y="36" width="18" height="3" rx="1.5" fill="#FFC8B0"/>
+    <text x="726" y="56" class="k">PULL REQUESTS</text>
+    <text x="726" y="90" class="v">9</text>
+    <text x="726" y="106" class="s">28 public repos</text>
+  </g>
+  <rect x="24" y="132" width="520" height="140" rx="12" class="card"/>
+  <text x="40" y="156" class="k">WEEKLY ACTIVITY</text>
+  <path d="M40.0 250.0 L49.4 250.0 L58.8 250.0 L68.2 250.0 L77.5 250.0 L86.9 250.0 L96.3 250.0 L105.7 250.0 L115.1 250.0 L124.5 250.0 L133.8 250.0 L143.2 250.0 L152.6 250.0 L162.0 236.8 L171.4 250.0 L180.8 243.4 L190.2 250.0 L199.5 240.7 L208.9 234.1 L218.3 250.0 L227.7 247.4 L237.1 240.7 L246.5 238.1 L255.8 215.6 L265.2 238.1 L274.6 250.0 L284.0 250.0 L293.4 247.4 L302.8 250.0 L312.2 250.0 L321.5 250.0 L330.9 247.4 L340.3 250.0 L349.7 250.0 L359.1 248.7 L368.5 250.0 L377.8 250.0 L387.2 247.4 L396.6 238.1 L406.0 226.2 L415.4 224.9 L424.8 174.6 L434.2 172.0 L443.5 206.4 L452.9 250.0 L462.3 246.0 L471.7 247.4 L481.1 244.7 L490.5 250.0 L499.8 205.1 L509.2 216.9 L518.6 232.8 L528.0 191.8 L528.0 250 L40.0 250Z" fill="url(#spark)" class="in" style="animation-delay:.5s"/>
+  <path d="M40.0 250.0 L49.4 250.0 L58.8 250.0 L68.2 250.0 L77.5 250.0 L86.9 250.0 L96.3 250.0 L105.7 250.0 L115.1 250.0 L124.5 250.0 L133.8 250.0 L143.2 250.0 L152.6 250.0 L162.0 236.8 L171.4 250.0 L180.8 243.4 L190.2 250.0 L199.5 240.7 L208.9 234.1 L218.3 250.0 L227.7 247.4 L237.1 240.7 L246.5 238.1 L255.8 215.6 L265.2 238.1 L274.6 250.0 L284.0 250.0 L293.4 247.4 L302.8 250.0 L312.2 250.0 L321.5 250.0 L330.9 247.4 L340.3 250.0 L349.7 250.0 L359.1 248.7 L368.5 250.0 L377.8 250.0 L387.2 247.4 L396.6 238.1 L406.0 226.2 L415.4 224.9 L424.8 174.6 L434.2 172.0 L443.5 206.4 L452.9 250.0 L462.3 246.0 L471.7 247.4 L481.1 244.7 L490.5 250.0 L499.8 205.1 L509.2 216.9 L518.6 232.8 L528.0 191.8" fill="none" stroke="url(#line)" stroke-width="2" stroke-linejoin="round" class="draw"/>
+  <circle cx="434.2" cy="172.0" r="4" fill="#FFE5A5"/><text x="434.2" y="163.0" text-anchor="middle" class="m" style="fill:#FFE5A5">59</text>
+  <text x="40" y="264" class="m">Dec 2025</text>
+  <text x="528" y="264" text-anchor="end" class="m">now</text>
+  <rect x="556" y="132" width="320" height="140" rx="12" class="card"/>
+  <text x="572" y="156" class="k">LANGUAGES</text>
+  <rect x="572.0" y="170" width="83.5" height="10" rx="5" fill="#C3A6FF" class="in" style="animation-delay:0.30s"/>
+  <rect x="657.5" y="170" width="50.7" height="10" rx="5" fill="#FFB3C6" class="in" style="animation-delay:0.38s"/>
+  <rect x="710.2" y="170" width="38.5" height="10" rx="5" fill="#A0E7E5" class="in" style="animation-delay:0.46s"/>
+  <rect x="750.7" y="170" width="37.9" height="10" rx="5" fill="#FFE5A5" class="in" style="animation-delay:0.54s"/>
+  <rect x="790.6" y="170" width="33.9" height="10" rx="5" fill="#FFC8B0" class="in" style="animation-delay:0.62s"/>
+  <rect x="826.5" y="170" width="31.5" height="10" rx="5" fill="#B8C0FF" class="in" style="animation-delay:0.70s"/>
+  <circle cx="577" cy="200" r="4.5" fill="#C3A6FF"/><text x="588" y="204" class="s">JavaScript <tspan class="m">24%</tspan></text>
+  <circle cx="727" cy="200" r="4.5" fill="#FFB3C6"/><text x="738" y="204" class="s">TypeScript <tspan class="m">15%</tspan></text>
+  <circle cx="577" cy="222" r="4.5" fill="#A0E7E5"/><text x="588" y="226" class="s">C# <tspan class="m">12%</tspan></text>
+  <circle cx="727" cy="222" r="4.5" fill="#FFE5A5"/><text x="738" y="226" class="s">ShaderLab <tspan class="m">11%</tspan></text>
+  <circle cx="577" cy="244" r="4.5" fill="#FFC8B0"/><text x="588" y="248" class="s">C++ <tspan class="m">10%</tspan></text>
+  <circle cx="727" cy="244" r="4.5" fill="#B8C0FF"/><text x="738" y="248" class="s">HTML <tspan class="m">10%</tspan></text>
+  <text x="876" y="290" text-anchor="end" class="m">✿ auto-updated Dec 26, 2026 · github actions</text>
+</svg>
